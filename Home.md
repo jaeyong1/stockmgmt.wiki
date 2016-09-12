@@ -10,7 +10,7 @@ author : jaeyong1@naver.com
 <브링업단계>
 패키지 별로 업무를 다르게 가져감
 - pom.xml설정 : 내부톰캣을 위해 dependency에 tomcat-embed-jasper 추가
-               JDBC를 위해 dependency에 mybastis 와 mybastis-spring 추가
+- pom.xml설정 : JDBC를 위해 dependency에 mybastis 와 mybastis-spring 추가
 - Controller패키지 : 처음 접근하는 레이어
 - config패키지 : views폴더의 jsp를 연결하기 위한 설정 
 - domain패키지 : 모델(주고받는클래스단위)을 정의하고, getter setter구현
