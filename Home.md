@@ -22,3 +22,6 @@ author : jaeyong1@naver.com
 - src/main/resources/mapper/mymapper.xml 생성, DB컬럼명과 모델(클래스)의 변수명을 매핑시킴
 
 Maven clean -> Maven install -> spring boot app 순으로 실행
+
+<git push>
+C:\www\stockmgmt>git push origin master
