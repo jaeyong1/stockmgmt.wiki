@@ -6,7 +6,7 @@ author : jaeyong1@naver.com
 - 프로젝트이름은 stockmgmt가아닌 다른이름의 폴더를 생성해서 git clone 진행..
 - 프로젝트 우클 -> Maven -> Update project
 - 프로젝트 우클 -> Maven항목에서 Active Maven Profile에 있는 pom.xml를 지워서 공란으로 해야함
-
+- cafe24는 mysql 외부ip 접속허용. 나의현재공인ip로변경필요.
 
 <브링업단계>
 패키지 별로 업무를 다르게 가져감
