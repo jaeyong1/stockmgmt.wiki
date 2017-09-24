@@ -7,6 +7,6 @@
 ### 출고요청한 목록 화면
 ![3.jpg](http://jaeyong1.cafe24.com/_GITHUB_IMG/innoparts/3.jpg)
 
-## 
+### 출고요청사항 상세내용
 ![2.jpg](http://jaeyong1.cafe24.com/_GITHUB_IMG/innoparts/2.jpg)
 
