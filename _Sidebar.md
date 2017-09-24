@@ -3,7 +3,7 @@
 # 구현관련
 * [구현준비][impl] 
 * [패키지별 역할구분][role]
-* [구현문서(.doc)][impldoc]
+* [구현상세문서(.doc)][impldoc]
 # 사용관련
 * [스크린샷][screenshot]
 * [유저가이드(.ppt)][guide]
