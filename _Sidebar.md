@@ -3,10 +3,10 @@
 # 구현관련
 * [구현준비][impl] 
 * [패키지별 역할구분][role]
-* [구현문서][impldoc]
+* [구현문서(.doc)][impldoc]
 # 사용관련
 * [스크린샷][screenshot]
-* [유저가이드][guide]
+* [유저가이드(.ppt)][guide]
 
 [home]: https://github.com/jaeyong1/stockmgmt/wiki
 [impl]: https://github.com/jaeyong1/stockmgmt/wiki/Prepare-to-Implement
