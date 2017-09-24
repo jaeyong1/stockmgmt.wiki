@@ -1,5 +1,5 @@
+h2. 브링업단계
 
-<브링업단계>
 패키지 별로 업무를 다르게 가져감
 - pom.xml설정 : 내부톰캣을 위해 dependency에 tomcat-embed-jasper 추가
 - pom.xml설정 : JDBC를 위해 dependency에 mybastis 와 mybastis-spring 추가
