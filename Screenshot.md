@@ -4,7 +4,7 @@
 ### 나의 재산목록이 표시됨
 ![1.jpg](http://jaeyong1.cafe24.com/_GITHUB_IMG/innoparts/1.jpg)
 
-### 출고요청을 하는 화면
+### 출고요청한 목록 화면
 ![3.jpg](http://jaeyong1.cafe24.com/_GITHUB_IMG/innoparts/3.jpg)
 
 ## 
