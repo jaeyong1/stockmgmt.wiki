@@ -1,4 +1,5 @@
 **상세구현 소개**
+
 - 사용자, 프로젝트와 부품간 관계
 - 출고업무 소개
 - 로그인 및 회원 가입
@@ -19,5 +20,8 @@
 - 타 개발자 출고업무
 -- 파트너출고요청이란?
 -- 파트너 재고 조회화면
+-- 파트너자재 출고요청서 작성하기
+-- 협의출고 확인 및 승인
+- 기대사항
 
 [클릭해서 다운로드](https://github.com/jaeyong1/stockmgmt/raw/master/documents/innoparts_user_guide.pptx)
